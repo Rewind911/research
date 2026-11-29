@@ -1,44 +1,44 @@
 {
  "contract": {
-  "asof": "2026-11-29T06:47:37Z",
-  "avg_hold_min": 41.86252895527275,
-  "avg_leverage": 393.92217292369736,
+  "asof": "2026-11-29T15:28:50Z",
+  "avg_hold_min": 42.02390807166092,
+  "avg_leverage": 393.79387829341823,
   "cap": 5000000.0,
   "date": "2026-11-29",
-  "house": 8424696.700250437,
-  "lp": 4947599.715434914,
-  "margin": 1267306.8118221883,
-  "mint_rate": 10.511414453511899,
+  "house": 8504867.664268436,
+  "lp": 4990836.953484621,
+  "margin": 1148772.9201789082,
+  "mint_rate": 10.515004510023532,
   "mint_rule": "supply x rebateC36/1e36",
   "oi_by_asset": {
    "BTC": {
-    "long": 19224774.158853084,
-    "short": 2641571.377604
+    "long": 8721413.773757081,
+    "short": 1983625.764248
    },
    "ETH": {
-    "long": 8487057.533248,
-    "short": 4129409.613248
+    "long": 6866951.562664,
+    "short": 4334563.012664
    }
   },
-  "oi_long": 27711831.692101084,
-  "oi_short": 6770980.990852,
-  "open_positions": 775,
-  "positions_all_time": 2427163,
+  "oi_long": 15588365.336421082,
+  "oi_short": 6318188.776912,
+  "open_positions": 698,
+  "positions_all_time": 2430074,
   "queue": 0.0,
-  "reserve": 3477096.984815523,
-  "skew_x_house": 2.4856503974352675,
-  "staked": 9474800654.605158,
+  "reserve": 3514030.7107838145,
+  "skew_x_house": 1.0899848093411193,
+  "staked": 9477284698.578192,
   "stale": false,
-  "supply": 9547136776.384884,
+  "supply": 9550397494.597748,
   "tail": 263336521.87698057,
-  "timelock_events": 3,
+  "timelock_events": 6,
   "timelock_last": {
-   "block": 52498575,
+   "block": 52560114,
    "kind": "other",
-   "op": "0x93cf8ae3a5e4070981a7d8c173a0e286573a92c2cc74c6c0713e99be8ac979c9",
-   "time": "2026-11-28T19:43:33Z",
+   "op": "0x7827b08e2d1fb652be756f1265c16cff91b9077468af0f6263f1561f376de362",
+   "time": "2026-11-29T12:32:23Z",
    "topic": "0x78f3bc93d9f0e2beb7fc8fe3192b142c5e70b8813403674aff3f81fc83af5b39",
-   "tx": "0xa67cb56c6d826d6830eba02133787bd2a0f8a8cbf327ec110243ee784d4f0b89"
+   "tx": "0x1a528b767bb568795f6585d5dcc2e89a32ff3b48f8eb2e3c8ccd2cc726de4b8e"
   }
  },
  "contract_history": [
@@ -1469,45 +1469,45 @@
    }
   },
   {
-   "asof": "2026-11-29T06:47:37Z",
-   "avg_hold_min": 41.86252895527275,
-   "avg_leverage": 393.92217292369736,
+   "asof": "2026-11-29T15:28:50Z",
+   "avg_hold_min": 42.02390807166092,
+   "avg_leverage": 393.79387829341823,
    "cap": 5000000.0,
    "date": "2026-11-29",
-   "house": 8424696.700250437,
-   "lp": 4947599.715434914,
-   "margin": 1267306.8118221883,
-   "mint_rate": 10.511414453511899,
+   "house": 8504867.664268436,
+   "lp": 4990836.953484621,
+   "margin": 1148772.9201789082,
+   "mint_rate": 10.515004510023532,
    "mint_rule": "supply x rebateC36/1e36",
    "oi_by_asset": {
     "BTC": {
-     "long": 19224774.158853084,
-     "short": 2641571.377604
+     "long": 8721413.773757081,
+     "short": 1983625.764248
     },
     "ETH": {
-     "long": 8487057.533248,
-     "short": 4129409.613248
+     "long": 6866951.562664,
+     "short": 4334563.012664
     }
    },
-   "oi_long": 27711831.692101084,
-   "oi_short": 6770980.990852,
-   "open_positions": 775,
-   "positions_all_time": 2427163,
+   "oi_long": 15588365.336421082,
+   "oi_short": 6318188.776912,
+   "open_positions": 698,
+   "positions_all_time": 2430074,
    "queue": 0.0,
-   "reserve": 3477096.984815523,
-   "skew_x_house": 2.4856503974352675,
-   "staked": 9474800654.605158,
+   "reserve": 3514030.7107838145,
+   "skew_x_house": 1.0899848093411193,
+   "staked": 9477284698.578192,
    "stale": false,
-   "supply": 9547136776.384884,
+   "supply": 9550397494.597748,
    "tail": 263336521.87698057,
-   "timelock_events": 3,
+   "timelock_events": 6,
    "timelock_last": {
-    "block": 52498575,
+    "block": 52560114,
     "kind": "other",
-    "op": "0x93cf8ae3a5e4070981a7d8c173a0e286573a92c2cc74c6c0713e99be8ac979c9",
-    "time": "2026-11-28T19:43:33Z",
+    "op": "0x7827b08e2d1fb652be756f1265c16cff91b9077468af0f6263f1561f376de362",
+    "time": "2026-11-29T12:32:23Z",
     "topic": "0x78f3bc93d9f0e2beb7fc8fe3192b142c5e70b8813403674aff3f81fc83af5b39",
-    "tx": "0xa67cb56c6d826d6830eba02133787bd2a0f8a8cbf327ec110243ee784d4f0b89"
+    "tx": "0x1a528b767bb568795f6585d5dcc2e89a32ff3b48f8eb2e3c8ccd2cc726de4b8e"
    }
   }
  ],
@@ -1814,7 +1814,7 @@
   }
  ],
  "data_through": "2026-11-28",
- "fetched_at": "2026-11-29T06:47:37Z",
+ "fetched_at": "2026-11-29T15:28:50Z",
  "sources": {
   "assets": "https://paperdash-api.onrender.com/api/assets",
   "contract": "https://paperdash-api.onrender.com/api/overview",
@@ -1826,15 +1826,15 @@
  },
  "today_so_far": {
   "date": "2026-11-29",
-  "holders": 215724,
-  "revenue": 221830,
-  "tvl": 19189655
+  "holders": 92234,
+  "revenue": 97088,
+  "tvl": 19344474
  },
  "totals": {
-  "holders_24h": 215724,
+  "holders_24h": 92234,
   "holders_all_time": 72872307,
-  "revenue_24h": 221830,
+  "revenue_24h": 97088,
   "revenue_all_time": 78849984,
-  "tvl_now": 19189655.45629
+  "tvl_now": 19344474.68443
  }
 }
