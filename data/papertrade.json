@@ -1,35 +1,35 @@
 {
  "contract": {
-  "asof": "2026-11-30T19:03:29Z",
-  "avg_hold_min": 42.07263244052612,
-  "avg_leverage": 393.80490952583204,
+  "asof": "2026-12-01T06:47:35Z",
+  "avg_hold_min": 42.14203000869762,
+  "avg_leverage": 393.7835749671798,
   "cap": 5000000.0,
-  "date": "2026-11-30",
-  "house": 8576471.00441742,
-  "lp": 5000000.0,
-  "margin": 1214456.382656195,
-  "mint_rate": 10.52484971789953,
+  "date": "2026-12-01",
+  "house": 8455512.927463258,
+  "lp": 4977711.215628546,
+  "margin": 1296067.4614984773,
+  "mint_rate": 10.528909483936573,
   "mint_rule": "supply x rebateC36/1e36",
   "oi_by_asset": {
    "BTC": {
-    "long": 9436122.086377082,
-    "short": 3941675.631868
+    "long": 7079823.881077082,
+    "short": 3720177.276664595
    },
    "ETH": {
-    "long": 6691273.069816,
-    "short": 3836631.7198159997
+    "long": 7960137.947441,
+    "short": 4388089.335656
    }
   },
-  "oi_long": 16127395.156193081,
-  "oi_short": 7778307.351684,
-  "open_positions": 719,
-  "positions_all_time": 2443902,
+  "oi_long": 15039961.828518081,
+  "oi_short": 8108266.612320595,
+  "open_positions": 777,
+  "positions_all_time": 2449712,
   "queue": 0.0,
-  "reserve": 3576471.0044174185,
-  "skew_x_house": 0.9734875568527869,
-  "staked": 9485434089.719273,
+  "reserve": 3477801.7118347124,
+  "skew_x_house": 0.8197841190312114,
+  "staked": 9489097675.706524,
   "stale": false,
-  "supply": 9559339540.085516,
+  "supply": 9563026878.436335,
   "tail": 263336521.87698057,
   "timelock_events": 2,
   "timelock_last": {
@@ -1551,6 +1551,48 @@
     "topic": "0x78f3bc93d9f0e2beb7fc8fe3192b142c5e70b8813403674aff3f81fc83af5b39",
     "tx": "0x9badfb4ff48e0f9007ef11130a7bb255947b2d64832f42fe780027f38fb85a9e"
    }
+  },
+  {
+   "asof": "2026-12-01T06:47:35Z",
+   "avg_hold_min": 42.14203000869762,
+   "avg_leverage": 393.7835749671798,
+   "cap": 5000000.0,
+   "date": "2026-12-01",
+   "house": 8455512.927463258,
+   "lp": 4977711.215628546,
+   "margin": 1296067.4614984773,
+   "mint_rate": 10.528909483936573,
+   "mint_rule": "supply x rebateC36/1e36",
+   "oi_by_asset": {
+    "BTC": {
+     "long": 7079823.881077082,
+     "short": 3720177.276664595
+    },
+    "ETH": {
+     "long": 7960137.947441,
+     "short": 4388089.335656
+    }
+   },
+   "oi_long": 15039961.828518081,
+   "oi_short": 8108266.612320595,
+   "open_positions": 777,
+   "positions_all_time": 2449712,
+   "queue": 0.0,
+   "reserve": 3477801.7118347124,
+   "skew_x_house": 0.8197841190312114,
+   "staked": 9489097675.706524,
+   "stale": false,
+   "supply": 9563026878.436335,
+   "tail": 263336521.87698057,
+   "timelock_events": 2,
+   "timelock_last": {
+    "block": 52654744,
+    "kind": "other",
+    "op": "0x5e890daeadab9c8ed2f67d60e54e2b56de20e07a534ac0b354445236777ba6f8",
+    "time": "2026-11-30T14:23:42Z",
+    "topic": "0x78f3bc93d9f0e2beb7fc8fe3192b142c5e70b8813403674aff3f81fc83af5b39",
+    "tx": "0x9badfb4ff48e0f9007ef11130a7bb255947b2d64832f42fe780027f38fb85a9e"
+   }
   }
  ],
  "daily": [
@@ -1859,10 +1901,16 @@
    "holders": 90935,
    "revenue": 101619,
    "tvl": 19465108
+  },
+  {
+   "date": "2026-11-30",
+   "holders": 348263,
+   "revenue": 361430,
+   "tvl": 19203824
   }
  ],
- "data_through": "2026-11-29",
- "fetched_at": "2026-11-30T19:03:29Z",
+ "data_through": "2026-11-30",
+ "fetched_at": "2026-12-01T06:47:35Z",
  "sources": {
   "assets": "https://paperdash-api.onrender.com/api/assets",
   "contract": "https://paperdash-api.onrender.com/api/overview",
@@ -1873,16 +1921,16 @@
   "tvl": "https://api.llama.fi/protocol/papertrade"
  },
  "today_so_far": {
-  "date": "2026-11-30",
-  "holders": 243338,
-  "revenue": 255980,
-  "tvl": 19156930
+  "date": "2026-12-01",
+  "holders": 346910,
+  "revenue": 358710,
+  "tvl": 19217644
  },
  "totals": {
-  "holders_24h": 243338,
-  "holders_all_time": 72963242,
-  "revenue_24h": 255980,
-  "revenue_all_time": 78951603,
-  "tvl_now": 19156930.53809
+  "holders_24h": 346910,
+  "holders_all_time": 73311505,
+  "revenue_24h": 358710,
+  "revenue_all_time": 79313033,
+  "tvl_now": 19217644.35036
  }
 }
