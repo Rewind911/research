@@ -1,45 +1,38 @@
 {
  "contract": {
-  "asof": "2026-12-11T23:21:37Z",
-  "avg_hold_min": 45.03183195109889,
-  "avg_leverage": 396.4719827388014,
+  "asof": "2026-12-12T22:02:04Z",
+  "avg_hold_min": 45.27657798285953,
+  "avg_leverage": 396.3841260914019,
   "cap": 5000000.0,
-  "date": "2026-12-11",
-  "house": 8739440.618491672,
-  "lp": 5078939.003453928,
-  "margin": 1249161.75182362,
-  "mint_rate": 10.716731242381968,
+  "date": "2026-12-12",
+  "house": 8677214.895695528,
+  "lp": 5095798.272167124,
+  "margin": 1418709.5605940723,
+  "mint_rate": 10.721305705959045,
   "mint_rule": "supply x rebateC36/1e36",
   "oi_by_asset": {
    "BTC": {
-    "long": 6746817.98201138,
-    "short": 4760155.17365
+    "long": 11199925.691367885,
+    "short": 5457504.945
    },
    "ETH": {
-    "long": 10353415.27,
-    "short": 3734853.44
+    "long": 12648856.08,
+    "short": 2815755.1
    }
   },
-  "oi_long": 17100233.25201138,
-  "oi_short": 8495008.61365,
-  "open_positions": 923,
-  "positions_all_time": 2609784,
+  "oi_long": 23848781.771367885,
+  "oi_short": 8273260.045,
+  "open_positions": 928,
+  "positions_all_time": 2617276,
   "queue": 0.0,
-  "reserve": 3660501.615037745,
-  "skew_x_house": 0.9846424976163457,
-  "staked": 9651124347.632614,
+  "reserve": 3581416.6235284037,
+  "skew_x_house": 1.7949908943818336,
+  "staked": 9656048721.08085,
   "stale": false,
-  "supply": 9733618574.291328,
+  "supply": 9737773393.763256,
   "tail": 263336521.87698057,
-  "timelock_events": 2,
-  "timelock_last": {
-   "block": 53614518,
-   "kind": "other",
-   "op": "0xce3bc028cd4c3b6dd3abaca93daa9f3e8be25cc74a9ec6f4d782c927ceeb3d89",
-   "time": "2026-12-11T12:38:35Z",
-   "topic": "0x2a08801cf3674ab09756ae78a3a4833813465af6af958136b360eab6b71c8952",
-   "tx": "0x0b76b43bccefdb29c9ef8e6e1c467e1f511cf1fcd97ea1a61c18aec48e950fdc"
-  }
+  "timelock_events": 0,
+  "timelock_last": null
  },
  "contract_history": [
   {
@@ -1992,6 +1985,41 @@
     "topic": "0x2a08801cf3674ab09756ae78a3a4833813465af6af958136b360eab6b71c8952",
     "tx": "0x0b76b43bccefdb29c9ef8e6e1c467e1f511cf1fcd97ea1a61c18aec48e950fdc"
    }
+  },
+  {
+   "asof": "2026-12-12T22:02:04Z",
+   "avg_hold_min": 45.27657798285953,
+   "avg_leverage": 396.3841260914019,
+   "cap": 5000000.0,
+   "date": "2026-12-12",
+   "house": 8677214.895695528,
+   "lp": 5095798.272167124,
+   "margin": 1418709.5605940723,
+   "mint_rate": 10.721305705959045,
+   "mint_rule": "supply x rebateC36/1e36",
+   "oi_by_asset": {
+    "BTC": {
+     "long": 11199925.691367885,
+     "short": 5457504.945
+    },
+    "ETH": {
+     "long": 12648856.08,
+     "short": 2815755.1
+    }
+   },
+   "oi_long": 23848781.771367885,
+   "oi_short": 8273260.045,
+   "open_positions": 928,
+   "positions_all_time": 2617276,
+   "queue": 0.0,
+   "reserve": 3581416.6235284037,
+   "skew_x_house": 1.7949908943818336,
+   "staked": 9656048721.08085,
+   "stale": false,
+   "supply": 9737773393.763256,
+   "tail": 263336521.87698057,
+   "timelock_events": 0,
+   "timelock_last": null
   }
  ],
  "daily": [
@@ -2366,10 +2394,16 @@
    "holders": 305405,
    "revenue": 332914,
    "tvl": 20135379
+  },
+  {
+   "date": "2026-12-11",
+   "holders": 526429,
+   "revenue": 544577,
+   "tvl": 20293976
   }
  ],
- "data_through": "2026-12-10",
- "fetched_at": "2026-12-11T23:21:37Z",
+ "data_through": "2026-12-11",
+ "fetched_at": "2026-12-12T22:02:04Z",
  "sources": {
   "assets": "https://paperdash-api.onrender.com/api/assets",
   "contract": "https://paperdash-api.onrender.com/api/overview",
@@ -2380,16 +2414,16 @@
   "tvl": "https://api.llama.fi/protocol/papertrade"
  },
  "today_so_far": {
-  "date": "2026-12-11",
-  "holders": 669601,
-  "revenue": 689692,
-  "tvl": 21261885
+  "date": "2026-12-12",
+  "holders": 40454,
+  "revenue": 48167,
+  "tvl": 21653288
  },
  "totals": {
-  "holders_24h": 669601,
-  "holders_all_time": 75795612,
-  "revenue_24h": 689692,
-  "revenue_all_time": 82074452,
-  "tvl_now": 21261885.68942
+  "holders_24h": 40454,
+  "holders_all_time": 76322041,
+  "revenue_24h": 48167,
+  "revenue_all_time": 82619029,
+  "tvl_now": 21653288.67724
  }
 }
