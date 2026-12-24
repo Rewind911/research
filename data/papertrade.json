@@ -1,8 +1,8 @@
 {
  "contract": {
-  "asof": "2026-12-24T06:47:29Z",
-  "avg_hold_min": 46.566399772132556,
-  "avg_leverage": 393.596794177891,
+  "asof": "2026-12-24T13:45:38Z",
+  "avg_hold_min": 46.616749897172134,
+  "avg_leverage": 393.41333538451164,
   "cap": 5000000.0,
   "date": "2026-12-24",
   "house": 6446485.415863097,
@@ -27,7 +27,7 @@
   "oi_long": 12243975.6844353,
   "oi_short": 7740290.833649999,
   "open_positions": 696,
-  "positions_all_time": 2785245,
+  "positions_all_time": 2788641,
   "queue": 0.0,
   "reserve": 3338705.8209300996,
   "skew_x_house": 0.6986263925615845,
@@ -2453,9 +2453,9 @@
    }
   },
   {
-   "asof": "2026-12-24T06:47:29Z",
-   "avg_hold_min": 46.566399772132556,
-   "avg_leverage": 393.596794177891,
+   "asof": "2026-12-24T13:45:38Z",
+   "avg_hold_min": 46.616749897172134,
+   "avg_leverage": 393.41333538451164,
    "cap": 5000000.0,
    "date": "2026-12-24",
    "house": 6446485.415863097,
@@ -2480,7 +2480,7 @@
    "oi_long": 12243975.6844353,
    "oi_short": 7740290.833649999,
    "open_positions": 696,
-   "positions_all_time": 2785245,
+   "positions_all_time": 2788641,
    "queue": 0.0,
    "reserve": 3338705.8209300996,
    "skew_x_house": 0.6986263925615845,
@@ -2945,7 +2945,7 @@
   }
  ],
  "data_through": "2026-12-23",
- "fetched_at": "2026-12-24T06:47:29Z",
+ "fetched_at": "2026-12-24T13:45:38Z",
  "sources": {
   "assets": "https://paperdash-api.onrender.com/api/assets",
   "contract": "https://paperdash-api.onrender.com/api/overview",
@@ -2957,15 +2957,15 @@
  },
  "today_so_far": {
   "date": "2026-12-24",
-  "holders": 16517,
-  "revenue": 31747,
-  "tvl": 19290568
+  "holders": 18531,
+  "revenue": 35672,
+  "tvl": 19345817
  },
  "totals": {
-  "holders_24h": 16517,
+  "holders_24h": 18531,
   "holders_all_time": 78279657,
-  "revenue_24h": 31747,
+  "revenue_24h": 35672,
   "revenue_all_time": 84843423,
-  "tvl_now": 19290568.63118
+  "tvl_now": 19345817.52278
  }
 }
